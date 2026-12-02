@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:16:13.971609+00:00",
+  "generated_at": "2026-12-02T15:57:50.601366+00:00",
   "status": "ok",
   "message": "Paper radar data generated successfully.",
   "source": "Google Scholar",
@@ -131,7 +131,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2401.02362",
       "google_scholar_id": "mOKBXQP7EO4J",
-      "cited_by": 209,
+      "cited_by": 210,
       "doi": "",
       "keywords": [
         "MA"
