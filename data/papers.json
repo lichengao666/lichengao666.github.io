@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:45:48.753171+00:00",
+  "generated_at": "2026-12-08T06:40:12.461345+00:00",
   "status": "ok",
   "message": "Paper radar data generated successfully.",
   "source": "Google Scholar",
@@ -105,7 +105,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2405.11936",
       "google_scholar_id": "5pXt1pDMLw4J",
-      "cited_by": 132,
+      "cited_by": 131,
       "doi": "",
       "keywords": [
         "UAV"
