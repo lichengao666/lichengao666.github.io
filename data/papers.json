@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:44:01.589630+00:00",
+  "generated_at": "2026-12-11T09:59:36.558375+00:00",
   "status": "ok",
   "message": "Paper radar data generated successfully.",
   "source": "Google Scholar",
@@ -85,12 +85,13 @@
   "journal_filter": "Curated venues include SCI/JCR Q1/Q2/Q3 journals, CAS 1/2/3-zone journals, and arXiv preprints in scripts/paper_config.json",
   "papers": [
     {
-      "title": "Advancements in UAV-based integrated sensing and communication: A comprehensive survey",
+      "title": "Predictive position control for movable antenna arrays in UAV communications: A spatio-temporal transformer-LSTM framework",
       "authors": [
-        "M Ahmed",
-        "AA Nasir",
-        "M Masood",
-        "KA Memon"
+        "K Yu",
+        "K Li",
+        "X Liu",
+        "Q Zhang",
+        "Z Feng"
       ],
       "journal": "arXiv",
       "quartile": "Preprint",
@@ -101,15 +102,15 @@
       "venue_type": "preprint",
       "published": "2025-01-01",
       "year": "2025",
-      "url": "https://arxiv.org/abs/2501.06526",
-      "google_scholar_id": "4N3-uZngThkJ",
-      "cited_by": 43,
+      "url": "https://arxiv.org/abs/2508.10720",
+      "google_scholar_id": "F_z_zH_GW6YJ",
+      "cited_by": 9,
       "doi": "",
       "keywords": [
-        "UAV AND ISAC"
+        "MA AND UAV"
       ],
       "concepts": [
-        "ISAC",
+        "MA",
         "UAV"
       ]
     },
@@ -134,7 +135,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2405.11936",
       "google_scholar_id": "5pXt1pDMLw4J",
-      "cited_by": 131,
+      "cited_by": 133,
       "doi": "",
       "keywords": [
         "UAV"
@@ -160,7 +161,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2401.02362",
       "google_scholar_id": "mOKBXQP7EO4J",
-      "cited_by": 211,
+      "cited_by": 213,
       "doi": "",
       "keywords": [
         "MA"
