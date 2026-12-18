@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:23:21.890251+00:00",
+  "generated_at": "2026-12-18T23:24:24.234184+00:00",
   "status": "ok",
   "message": "Paper radar data generated successfully.",
   "source": "Google Scholar",
@@ -85,34 +85,6 @@
   "journal_filter": "Curated venues include SCI/JCR Q1/Q2/Q3 journals, CAS 1/2/3-zone journals, and arXiv preprints in scripts/paper_config.json",
   "papers": [
     {
-      "title": "Energy-efficient secure communications via joint optimization of UAV trajectory and movable-antenna array beamforming",
-      "authors": [
-        "S Kim",
-        "J Gong",
-        "J Kang"
-      ],
-      "journal": "IEEE Wireless Communications Letters",
-      "quartile": "Q2",
-      "sci_quartile": "Q2",
-      "cas_zone": "中科院待核验",
-      "cas_note": "中科院待核验",
-      "rank_note": "Q2",
-      "venue_type": "journal",
-      "published": "2026-01-01",
-      "year": "2026",
-      "url": "https://ieeexplore.ieee.org/abstract/document/11321281/",
-      "google_scholar_id": "Lme9rsBz_YoJ",
-      "cited_by": 8,
-      "doi": "",
-      "keywords": [
-        "MA AND UAV"
-      ],
-      "concepts": [
-        "MA",
-        "UAV"
-      ]
-    },
-    {
       "title": "UAV-VisLoc: A large-scale dataset for UAV visual localization",
       "authors": [
         "W Xu",
@@ -133,7 +105,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2405.11936",
       "google_scholar_id": "5pXt1pDMLw4J",
-      "cited_by": 133,
+      "cited_by": 136,
       "doi": "",
       "keywords": [
         "UAV"
@@ -159,7 +131,7 @@
       "year": "2024",
       "url": "https://arxiv.org/abs/2401.02362",
       "google_scholar_id": "mOKBXQP7EO4J",
-      "cited_by": 214,
+      "cited_by": 215,
       "doi": "",
       "keywords": [
         "MA"
